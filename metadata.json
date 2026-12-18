@@ -1,0 +1,6 @@
+{
+  "name": "Pizza Queen",
+  "description": "Royal artisan pizza ordering app for Pizza Queen in Bhilwara, Rajasthan with live pizza customization, server-validated GST & delivery pricing, JSON order storage, and real-time order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
